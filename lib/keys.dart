@@ -1,7 +1,6 @@
 class Keys {
-  static const String CHANNEL_ID = 'app.yukams/locator_plugin';
-  static const String BACKGROUND_CHANNEL_ID =
-      'app.yukams/locator_plugin_background';
+  static const String CHANNEL_ID = 'com.awolapp.app.locator_plugin.notification_channel_id';
+  static const String BACKGROUND_CHANNEL_ID = 'com.awolapp.app.locator_plugin.background_notification_channel_id';
 
   static const String METHOD_SERVICE_INITIALIZED = 'LocatorService.initialized';
   static const String METHOD_PLUGIN_INITIALIZE_SERVICE =
